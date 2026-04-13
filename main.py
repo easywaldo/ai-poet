@@ -1,10 +1,10 @@
 import streamlit as st
-from dotenv import load_dotenv
+# from dotenv import load_dotenv
 from langchain.chat_models import init_chat_model
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 
-load_dotenv()
+# load_dotenv()
 
 # LLM 체인 구성
 llm = init_chat_model("gpt-4o-mini", model_provider="openai")
